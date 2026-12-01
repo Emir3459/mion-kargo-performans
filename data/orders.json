@@ -4,10 +4,10 @@
   "timezone": "Europe/Istanbul",
   "source": "migpack",
   "source_state": "connected",
-  "updated_at": "2026-11-26T09:41:11+03:00",
-  "snapshot_date": "2026-11-26",
+  "updated_at": "2026-12-01T10:58:10+03:00",
+  "snapshot_date": "2026-12-01",
   "period_start": "2026-10-19",
-  "period_end": "2026-11-26",
+  "period_end": "2026-12-01",
   "days": [
     {
       "date": "2026-10-19",
@@ -202,6 +202,31 @@
     {
       "date": "2026-11-26",
       "orders": 20,
+      "status": "active"
+    },
+    {
+      "date": "2026-11-27",
+      "orders": 88,
+      "status": "active"
+    },
+    {
+      "date": "2026-11-28",
+      "orders": 34,
+      "status": "active"
+    },
+    {
+      "date": "2026-11-29",
+      "orders": 1,
+      "status": "active"
+    },
+    {
+      "date": "2026-11-30",
+      "orders": 40,
+      "status": "active"
+    },
+    {
+      "date": "2026-12-01",
+      "orders": 4,
       "status": "active"
     }
   ]
