@@ -241,8 +241,8 @@
     },
     {
       "date": "2026-12-04",
-      "orders": 0,
-      "status": "no_orders"
+      "orders": 32,
+      "status": "active"
     },
     {
       "date": "2026-12-05",
