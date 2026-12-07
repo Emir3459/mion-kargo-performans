@@ -87,7 +87,8 @@ def update_file(day, total):
     existing = next((item for item in days if item["date"] == date_text), None)
     previous = existing.copy() if existing is not None else None
 
-    depot_closed = day.weekday() == 6 and total == 0
+    # Confirmed operational closure; retain the source total in fetch logs.
+    depot_closed = date_text == "2026-12-06" or (day.weekday() == 6 and total == 0)
 
     if existing:
         if depot_closed or (existing.get("status") == "closed" and total == 0):
