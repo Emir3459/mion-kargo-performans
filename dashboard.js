@@ -103,8 +103,7 @@
     byId('dailyRows').replaceChildren(...visible.map(day=>{
       const row=node('tr');const date=node('td');date.append(node('strong',fullDate(day.date)));
       const status=node('td');status.append(node('span',statusLabel(day),`status ${day.status==='closed'?'closed':''}`));
-      const difference=day.orders===null ? null : day.orders-averages.get(day.date.slice(0,7));
-      row.append(date,node('td',MONTHS[Number(day.date.slice(5,7))-1]),node('td',day.orders===null?'—':number(day.orders),'num'),status,node('td',difference===null?'—':`${difference>=0?'+':''}${number(difference)}`));return row;
+      row.append(date,node('td',MONTHS[Number(day.date.slice(5,7))-1]),node('td',day.orders===null?'—':number(day.orders),'num'),status);return row;
     }));
     renderChart(visible,averages);
   }
